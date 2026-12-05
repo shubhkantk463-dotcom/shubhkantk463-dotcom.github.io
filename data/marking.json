@@ -1,0 +1,595 @@
+{
+ "jee-main": {
+  "default": {
+   "mcq": {
+    "full": 4,
+    "neg": -1,
+    "partial": [],
+    "mode": "tiered"
+   },
+   "numerical": {
+    "full": 4,
+    "neg": 0,
+    "partial": [],
+    "mode": "tiered"
+   },
+   "integer": {
+    "full": 4,
+    "neg": 0,
+    "partial": [],
+    "mode": "tiered"
+   }
+  },
+  "years": {}
+ },
+ "jee-advanced": {
+  "default": {
+   "mcq": {
+    "full": 3,
+    "neg": -1,
+    "partial": [],
+    "mode": "tiered"
+   },
+   "mcqm": {
+    "full": 4,
+    "neg": -2,
+    "partial": [
+     3,
+     2,
+     1
+    ],
+    "mode": "tiered"
+   },
+   "numerical": {
+    "full": 4,
+    "neg": 0,
+    "partial": [],
+    "mode": "tiered"
+   },
+   "integer": {
+    "full": 4,
+    "neg": 0,
+    "partial": [],
+    "mode": "tiered"
+   }
+  },
+  "years": {
+   "2007": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2008": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2009": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2010": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2011": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2012": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2013": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2014": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2015": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2016": {
+    "mcq": {
+     "full": 4,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2017": {
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      1
+     ],
+     "mode": "per-correct"
+    },
+    "integer": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2018": {
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2019": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2020": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2021": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 2,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2022": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2023": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 3,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2024": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2025": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   },
+   "2026": {
+    "mcq": {
+     "full": 3,
+     "neg": -1,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "mcqm": {
+     "full": 4,
+     "neg": -2,
+     "partial": [
+      3,
+      2,
+      1
+     ],
+     "mode": "tiered"
+    },
+    "numerical": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    },
+    "integer": {
+     "full": 4,
+     "neg": 0,
+     "partial": [],
+     "mode": "tiered"
+    }
+   }
+  }
+ },
+ "source_note": {
+  "2018": "official",
+  "2021": "official",
+  "2022": "official",
+  "2023": "official",
+  "2024": "official",
+  "2025": "official",
+  "2026": "official",
+  "2007": "documented",
+  "2008": "documented",
+  "2009": "documented",
+  "2010": "documented",
+  "2011": "documented",
+  "2012": "documented",
+  "2013": "documented",
+  "2014": "documented",
+  "2015": "documented",
+  "2016": "documented",
+  "2017": "documented",
+  "2019": "documented",
+  "2020": "documented"
+ }
+}
