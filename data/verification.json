@@ -1,0 +1,509 @@
+{
+ "questions": 19100,
+ "papers": 281,
+ "withSolution": 19077,
+ "withImages": 3168,
+ "byExam": {
+  "jee-main": 15200,
+  "jee-advanced": 3900
+ },
+ "byType": {
+  "mcq": 13652,
+  "mcqm": 759,
+  "numerical": 731,
+  "integer": 3958
+ },
+ "bySubject": {
+  "jee-main chemistry": 4844,
+  "jee-main mathematics": 4786,
+  "jee-main physics": 5570,
+  "jee-advanced chemistry": 1234,
+  "jee-advanced mathematics": 1772,
+  "jee-advanced physics": 894
+ },
+ "byYear": {
+  "jee-advanced 1978": 30,
+  "jee-advanced 1979": 39,
+  "jee-advanced 1980": 52,
+  "jee-advanced 1981": 47,
+  "jee-advanced 1982": 61,
+  "jee-advanced 1983": 81,
+  "jee-advanced 1984": 56,
+  "jee-advanced 1985": 63,
+  "jee-advanced 1986": 56,
+  "jee-advanced 1987": 45,
+  "jee-advanced 1988": 49,
+  "jee-advanced 1989": 44,
+  "jee-advanced 1990": 39,
+  "jee-advanced 1991": 45,
+  "jee-advanced 1992": 40,
+  "jee-advanced 1993": 51,
+  "jee-advanced 1994": 65,
+  "jee-advanced 1995": 43,
+  "jee-advanced 1996": 48,
+  "jee-advanced 1997": 37,
+  "jee-advanced 1998": 70,
+  "jee-advanced 1999": 59,
+  "jee-advanced 2000": 65,
+  "jee-advanced 2001": 56,
+  "jee-advanced 2002": 47,
+  "jee-advanced 2003": 49,
+  "jee-advanced 2004": 59,
+  "jee-advanced 2005": 87,
+  "jee-advanced 2006": 119,
+  "jee-advanced 2007": 132,
+  "jee-advanced 2008": 135,
+  "jee-advanced 2009": 117,
+  "jee-advanced 2010": 141,
+  "jee-advanced 2011": 129,
+  "jee-advanced 2012": 120,
+  "jee-advanced 2013": 120,
+  "jee-advanced 2014": 120,
+  "jee-advanced 2015": 120,
+  "jee-advanced 2016": 108,
+  "jee-advanced 2017": 108,
+  "jee-advanced 2018": 108,
+  "jee-advanced 2019": 108,
+  "jee-advanced 2020": 108,
+  "jee-advanced 2021": 114,
+  "jee-advanced 2022": 108,
+  "jee-advanced 2023": 102,
+  "jee-advanced 2024": 102,
+  "jee-advanced 2025": 96,
+  "jee-advanced 2026": 102,
+  "jee-main 2002": 176,
+  "jee-main 2003": 172,
+  "jee-main 2004": 181,
+  "jee-main 2005": 178,
+  "jee-main 2006": 129,
+  "jee-main 2007": 92,
+  "jee-main 2008": 81,
+  "jee-main 2009": 69,
+  "jee-main 2010": 70,
+  "jee-main 2011": 70,
+  "jee-main 2012": 352,
+  "jee-main 2013": 373,
+  "jee-main 2014": 371,
+  "jee-main 2015": 209,
+  "jee-main 2016": 200,
+  "jee-main 2017": 216,
+  "jee-main 2018": 287,
+  "jee-main 2019": 1125,
+  "jee-main 2020": 990,
+  "jee-main 2021": 1837,
+  "jee-main 2022": 1670,
+  "jee-main 2023": 1705,
+  "jee-main 2024": 1799,
+  "jee-main 2025": 1424,
+  "jee-main 2026": 1424
+ },
+ "chapterCount": 96,
+ "topChapters": {
+  "thermodynamics": 468,
+  "definite-integration": 444,
+  "coordination-compounds": 437,
+  "matrices-and-determinants": 423,
+  "current-electricity": 403,
+  "chemical-bonding-and-molecular-structure": 400,
+  "vector-algebra": 398,
+  "basics-of-organic-chemistry": 388,
+  "aldehydes-ketones-and-carboxylic-acids": 383,
+  "electrostatics": 372,
+  "rotational-motion": 362,
+  "probability": 354,
+  "geometrical-optics": 349,
+  "units-and-measurements": 347,
+  "limits-continuity-and-differentiability": 341,
+  "complex-numbers": 325,
+  "application-of-derivatives": 321,
+  "quadratic-equation-and-inequalities": 311,
+  "some-basic-concepts-of-chemistry": 311,
+  "sequences-and-series": 304,
+  "structure-of-atom": 303,
+  "electrochemistry": 300,
+  "differential-equations": 293,
+  "chemical-kinetics-and-nuclear-chemistry": 291,
+  "permutations-and-combinations": 291
+ },
+ "problems": {
+  "mcqWithoutOptions": 3,
+  "mcqWithoutCorrect": 55,
+  "typedAnswerNotCheckable": 670,
+  "mcqWithUnexpectedOptionCount": 55,
+  "imagesReferenced": 6532,
+  "imagesMissingOnDisk": 0,
+  "duplicateContentWithinPaper": 0,
+  "duplicateContentAcrossPapers": 0
+ },
+ "samples": {
+  "mcqWithoutOptions": [
+   {
+    "paper": "jee-advanced-2017-paper-1-offline",
+    "id": "fh1LQrUXp95anDfTCc1kjxpaffv",
+    "exam": "jee-advanced",
+    "year": 2017
+   },
+   {
+    "paper": "jee-main-2014-online-11th-april-morning-slot",
+    "id": "zPhviNGHL2accSVhxOLGW",
+    "exam": "jee-main",
+    "year": 2014
+   },
+   {
+    "paper": "jee-main-2019-online-9th-january-morning-slot",
+    "id": "1dHMda3zohOtFwklZhLEe",
+    "exam": "jee-main",
+    "year": 2019
+   }
+  ],
+  "mcqWithoutCorrect": [
+   {
+    "paper": "aieee-2002",
+    "id": "PVj9lnQsnNNTeGT1",
+    "exam": "jee-main",
+    "year": 2002
+   },
+   {
+    "paper": "aieee-2002",
+    "id": "BRlFiH6S5JAIOpYZ",
+    "exam": "jee-main",
+    "year": 2002
+   },
+   {
+    "paper": "aieee-2012-online-12th-may",
+    "id": "mvkk1vp0",
+    "exam": "jee-main",
+    "year": 2012
+   },
+   {
+    "paper": "aieee-2012-online-19th-may",
+    "id": "mvkk24of",
+    "exam": "jee-main",
+    "year": 2012
+   },
+   {
+    "paper": "aieee-2012",
+    "id": "e4iI1qyGqr7MvABX",
+    "exam": "jee-main",
+    "year": 2012
+   },
+   {
+    "paper": "iit-jee-2011-paper-1-offline",
+    "id": "1l2sktfqk",
+    "exam": "jee-advanced",
+    "year": 2011
+   },
+   {
+    "paper": "jee-advanced-2017-paper-2-offline",
+    "id": "lL3kvicPgsvYHIcX571kjy3qdvy",
+    "exam": "jee-advanced",
+    "year": 2017
+   },
+   {
+    "paper": "jee-advanced-2017-paper-2-offline",
+    "id": "zYowBa7N8hymNQ7iAK1kjy5of7w",
+    "exam": "jee-advanced",
+    "year": 2017
+   },
+   {
+    "paper": "jee-advanced-2017-paper-2-offline",
+    "id": "1kz18m6e9",
+    "exam": "jee-advanced",
+    "year": 2017
+   },
+   {
+    "paper": "jee-advanced-2022-paper-1-online",
+    "id": "l7el90mp",
+    "exam": "jee-advanced",
+    "year": 2022
+   },
+   {
+    "paper": "jee-advanced-2025-paper-2-online",
+    "id": "maw573ey",
+    "exam": "jee-advanced",
+    "year": 2025
+   },
+   {
+    "paper": "jee-main-2013-online-22th-april-morning-slot",
+    "id": "mvjkd22i",
+    "exam": "jee-main",
+    "year": 2013
+   },
+   {
+    "paper": "jee-main-2013-online-25th-april-morning-slot",
+    "id": "V6eVK2hpfgO15ahkce3oh",
+    "exam": "jee-main",
+    "year": 2013
+   },
+   {
+    "paper": "jee-main-2013-online-25th-april-morning-slot",
+    "id": "mvjkdtfn",
+    "exam": "jee-main",
+    "year": 2013
+   },
+   {
+    "paper": "jee-main-2013-online-9th-april-morning-slot",
+    "id": "3dfVGHMjCImgq9UMNQLL3",
+    "exam": "jee-main",
+    "year": 2013
+   },
+   {
+    "paper": "jee-main-2014-online-9th-april-morning-slot",
+    "id": "G02nOG9q7iCXRwR2eMhJy",
+    "exam": "jee-main",
+    "year": 2014
+   },
+   {
+    "paper": "jee-main-2015-offline",
+    "id": "ebq7jDvSzMjj78Vk",
+    "exam": "jee-main",
+    "year": 2015
+   },
+   {
+    "paper": "jee-main-2015-online-10th-april-morning-slot",
+    "id": "rSl2YWjM36ZNkrpkBJcju",
+    "exam": "jee-main",
+    "year": 2015
+   },
+   {
+    "paper": "jee-main-2015-online-10th-april-morning-slot",
+    "id": "MtoEgwx3roHwxoEgt00nK",
+    "exam": "jee-main",
+    "year": 2015
+   },
+   {
+    "paper": "jee-main-2015-online-10th-april-morning-slot",
+    "id": "MKdVuYVvUPnmQBKmVpA6F",
+    "exam": "jee-main",
+    "year": 2015
+   }
+  ],
+  "typedAnswerNotCheckable": [
+   {
+    "paper": "iit-jee-1978",
+    "id": "EkSUDJUk8rGHtxFo",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "dkTYZzclSiZ7c8cW",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "B4u3dZ7bzzPfIlkw",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "kJ7KuOZeaZqgRXYE",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "k2VGKVwHvajFMJLp",
+    "kind": "none",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "z4bbHjVDe7scQUy7",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "gKIR7bFvNRkfeXes",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "r3KMqaE94eMFiZB5",
+    "kind": "none",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "Tv5n8pE2csvZ5fE0",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "UZpZ6HW6WXSJ4sy6",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "4LegO4eM1JbDcW5k",
+    "kind": "none",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "rFlALQ1wVlQf9Ruo",
+    "kind": "none",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "n0BZ7cO1vXV7IsB0",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "lJYgLjRdeoRqS44R",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "lfZsjclLdwoZ8RDW",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "VU5hoRa0Mq0uO4O8",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "dkTX8hX1MgBklTIt",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "14ja0Dz6vJ2IA560",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "gTvOORgS5YyHJ4Lk",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   },
+   {
+    "paper": "iit-jee-1978",
+    "id": "beC22RQTh6R1TB8w",
+    "kind": "text",
+    "exam": "jee-advanced",
+    "year": 1978,
+    "type": "numerical"
+   }
+  ],
+  "imagesMissingOnDisk": [],
+  "duplicateContentWithinPaper": [],
+  "duplicateContentAcrossPapers": []
+ },
+ "katex": {
+  "checked": 285766,
+  "failures": 14,
+  "samples": [
+   {
+    "f": "\\Lambda ^{\\inftyHOAc}=\\Lambda \\,^{\\inftyHCl}+\\Lambda \\,^{\\inftyNaOAc}- \\Lambda \\,^{\\inftyNaCl}",
+    "err": "KaTeX parse error: Undefined control sequence: \\inftyHOAc at position 11: \\Lambda ^{\\\u0332i\u0332n\u0332f\u0332t\u0332y\u0332H\u0332O\u0332A\u0332c\u0332}=\\Lambda \\,^{\\\u2026"
+   },
+   {
+    "f": "\\Lambda ^{\\inftyHOAc}=426.2+91.0- 126.5=390.7\\text{S cm}\\,^{2}\\text{mol}\\,^{- 1}",
+    "err": "KaTeX parse error: Undefined control sequence: \\inftyHOAc at position 11: \\Lambda ^{\\\u0332i\u0332n\u0332f\u0332t\u0332y\u0332H\u0332O\u0332A\u0332c\u0332}=426.2+91.0- 1\u2026"
+   },
+   {
+    "f": "\\\\mathit{M}_{1}\\\\mathit{M}\\,_{2}\\\\dots \\\\mathit{M}\\,_{\\mathit{m}}\\",
+    "err": "KaTeX parse error: Unexpected character: '\\' at position 66: \u2026\\,_{\\mathit{m}}\\\u0332"
+   },
+   {
+    "f": "2\\mathrm{KClO}_{3}(\\mathit{s})\u27f6{}^{\\DeltaMnO2}2\\mathrm{KCl}+3O_{2}(\\mathit{g})\\,_{(\\mathit{w})}",
+    "err": "KaTeX parse error: Undefined control sequence: \\DeltaMnO at position 36: \u2026mathit{s})\u27f6{}^{\\\u0332D\u0332e\u0332l\u0332t\u0332a\u0332M\u0332n\u0332O\u03322}2\\mathrm{KC"
+   },
+   {
+    "f": " \\Rightarrow {1 \\over d}\\left( {{{{a1} + 20d - {a1}} \\over {{a1}{a_{21}}}} \\right) = {4 \\over 9} \\Rightarrow {a1}{a\\,_{21}} = 45}",
+    "err": "KaTeX parse error: Expected '}', got '\\right' at position 76: \u2026{a1}{a_{21}}}} \\\u0332r\u0332i\u0332g\u0332h\u0332t\u0332) = {4 \\over 9}\u2026"
+   },
+   {
+    "f": "\\mathit{l}^{\\inftym}(\\mathrm{NaNO}_{3})=12.0\\mathrm{mSm}^{2}\\mathrm{mol}\\,^{- 1}",
+    "err": "KaTeX parse error: Undefined control sequence: \\inftym at position 13: \\mathit{l}^{\\\u0332i\u0332n\u0332f\u0332t\u0332y\u0332m\u0332}(\\mathrm{NaNO}\u2026"
+   },
+   {
+    "f": "\\mathit{l}^{\\inftym}(\\mathrm{AgNO}_{3})=13.3\\mathrm{mSm}^{2}\\mathrm{mol}\\,^{- 1}",
+    "err": "KaTeX parse error: Undefined control sequence: \\inftym at position 13: \\mathit{l}^{\\\u0332i\u0332n\u0332f\u0332t\u0332y\u0332m\u0332}(\\mathrm{AgNO}\u2026"
+   },
+   {
+    "f": "\\mathit{l}^{\\inftym}(\\mathrm{AgI})=(1)+(3)- (2)",
+    "err": "KaTeX parse error: Undefined control sequence: \\inftym at position 13: \\mathit{l}^{\\\u0332i\u0332n\u0332f\u0332t\u0332y\u0332m\u0332}(\\mathrm{AgI})\u2026"
+   },
+   {
+    "f": "\\mathit{l}^{\\inftym}(\\mathrm{AgI})=14.0",
+    "err": "KaTeX parse error: Undefined control sequence: \\inftym at position 13: \\mathit{l}^{\\\u0332i\u0332n\u0332f\u0332t\u0332y\u0332m\u0332}(\\mathrm{AgI})\u2026"
+   },
+   {
+    "f": "E^{\\ThetaZn2+/Zn}=- 0.76V",
+    "err": "KaTeX parse error: Undefined control sequence: \\ThetaZn at position 4: E^{\\\u0332T\u0332h\u0332e\u0332t\u0332a\u0332Z\u0332n\u03322+/Zn}=- 0.76V"
+   },
+   {
+    "f": "\\lim _{\\mathit{x}\\to 0+}^{\\frac{{}^{tan5(\\mathit{x})\\frac{1}{3}}}{{}_{5(\\mathit{x})\\frac{1}{3}}}\\frac{{}^{ln(1+3\\mathit{x}2)}}{{}_{3\\mathit{x}2}}\\times 5(\\mathit{x})^{\\frac{1}{3}}(3\\mathit{x}2)}_{\\frac{{}^{(tan- 1(3\\frac{\\mathit{x}}{\\sqrt{\\,}}))2}}{{}^{(3\\frac{\\mathit{x}}{\\sqrt{\\,}})2}}}",
+    "err": "KaTeX parse error: Double subscript at position 195: \u2026(3\\mathit{x}2)}_\u0332{\\frac{{}^{(tan\u2026"
+   },
+   {
+    "f": "\\lim _{\\mathit{x}\\to 0+}^{\\frac{{}^{tan5(\\mathit{x})\\frac{1}{3}}}{{}_{5(\\mathit{x})\\frac{1}{3}}}\\frac{{}^{ln(1+3\\mathit{x}2)}}{{}_{3\\mathit{x}2}}\\times 15\\mathit{x}^{\\frac{7}{3}}}_{\\frac{{}^{(tan- 1(3\\frac{\\mathit{x}}{\\sqrt{\\,}}))2}}{{}^{(3\\frac{\\mathit{x}}{\\sqrt{\\,}})2}}}",
+    "err": "KaTeX parse error: Double subscript at position 180: \u2026^{\\frac{7}{3}}}_\u0332{\\frac{{}^{(tan\u2026"
+   },
+   {
+    "f": "\\mathit{X}\u00af=\\frac{{}^{\u2211{}_{\\mathit{n}_{\\mathit{r}=0}}^{\\mathit{n}}\\mathit{C}_{\\mathit{r}}\\mathit{r}(\\mathit{r}- 1)}}{{}_{\u2211{}^{\\mathit{n}^{\\mathit{r}=0}}^{\\mathit{n}}\\mathit{C}_{\\mathit{r}}}}",
+    "err": "KaTeX parse error: Double superscript at position 153: \u2026{\\mathit{r}=0}}^\u0332{\\mathit{n}}\\ma\u2026"
+   },
+   {
+    "f": "\\frac{{}^{\u2211{}_{\\mathit{n}_{\\mathit{r}=0}}^{\\mathit{n}}\\mathit{C}_{\\mathit{r}}\\mathit{r}(\\mathit{r}- 1)}}{{}_{\u2211{}^{\\mathit{n}^{\\mathit{r}=0}}^{\\mathit{n}}\\mathit{C}_{\\mathit{r}}}}=60",
+    "err": "KaTeX parse error: Double superscript at position 141: \u2026{\\mathit{r}=0}}^\u0332{\\mathit{n}}\\ma\u2026"
+   }
+  ]
+ }
+}
